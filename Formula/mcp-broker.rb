@@ -3,8 +3,8 @@ class McpBroker < Formula
 
   desc "Local MCP broker for sharing upstream MCP servers across agent sessions"
   homepage "https://github.com/NavinAgrawal/mcp-broker"
-  url "https://files.pythonhosted.org/packages/c1/5f/0ae736200afed788174519ed616cf4e7037bc49f6845783e1274c525f0eb/mcp_broker-2.1.1.tar.gz"
-  sha256 "5c516e7be264851ddb84b31d7974a80c3ca38d1e6dda64c69796482603e061a0"
+  url "https://files.pythonhosted.org/packages/ea/85/ba934fb2fa8c5d661c997751d40f502f33728475c0b43be62a10dc352cf2/mcp_broker-2.2.0.tar.gz"
+  sha256 "320f637e0e69cf02879ed0f39a64ca14d58f5e35bb433a11a33d141587e496fb"
   license "Apache-2.0"
 
   depends_on "rust" => :build
